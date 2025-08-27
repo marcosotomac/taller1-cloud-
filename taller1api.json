@@ -1,0 +1,174 @@
+{
+	"info": {
+		"_postman_id": "42fe980e-b3cd-4d38-b51b-99775955cdc8",
+		"name": "api-students",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43477852",
+		"_collection_link": "https://marco-719148.postman.co/workspace/Certification~03c69f5d-3e50-4147-b549-1cb83d789bf1/collection/43477852-42fe980e-b3cd-4d38-b51b-99775955cdc8?action=share&source=collection_link&creator=43477852"
+	},
+	"item": [
+		{
+			"name": "Nuevo Estudiante",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "firstname",
+							"value": "Juan",
+							"type": "text"
+						},
+						{
+							"key": "lastname",
+							"value": "Pérez",
+							"type": "text"
+						},
+						{
+							"key": "gender",
+							"value": "masculino",
+							"type": "text"
+						},
+						{
+							"key": "age",
+							"value": "35",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://34.203.252.203:8000/students",
+					"protocol": "http",
+					"host": [
+						"34",
+						"203",
+						"252",
+						"203"
+					],
+					"port": "8000",
+					"path": [
+						"students"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Leer Estudiantes",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://34.203.252.203:8000/students",
+					"protocol": "http",
+					"host": [
+						"34",
+						"203",
+						"252",
+						"203"
+					],
+					"port": "8000",
+					"path": [
+						"students"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Leer 1 estudiante",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://34.203.252.203:8000/student/1",
+					"protocol": "http",
+					"host": [
+						"34",
+						"203",
+						"252",
+						"203"
+					],
+					"port": "8000",
+					"path": [
+						"student",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Modificar 1 Estudiante",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "firstname",
+							"value": "Geraldo",
+							"type": "text"
+						},
+						{
+							"key": "lastname",
+							"value": "Colchado Ruiz",
+							"type": "text"
+						},
+						{
+							"key": "gender",
+							"value": "masculino",
+							"type": "text"
+						},
+						{
+							"key": "age",
+							"value": "33",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://34.203.252.203:8000/student/1",
+					"protocol": "http",
+					"host": [
+						"34",
+						"203",
+						"252",
+						"203"
+					],
+					"port": "8000",
+					"path": [
+						"student",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar Estudiante",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://34.203.252.203:8000/student/1",
+					"protocol": "http",
+					"host": [
+						"34",
+						"203",
+						"252",
+						"203"
+					],
+					"port": "8000",
+					"path": [
+						"student",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
